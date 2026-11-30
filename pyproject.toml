@@ -5,8 +5,11 @@ description = "Vision-Language-Action model fine-tuning for robotics"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "torch>=2.9.1",
+    "lerobot",
 ]
+
+[tool.uv.sources]
+lerobot = { git = "https://github.com/huggingface/lerobot", rev = "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5" }
 
 [[tool.uv.index]]
 url = "https://scale-307185671274.d.codeartifact.us-west-2.amazonaws.com/pypi/scale-pypi/simple/"
